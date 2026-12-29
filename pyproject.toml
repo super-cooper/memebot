@@ -4,6 +4,8 @@ version = "0.0.0"
 requires-python = "~=3.14.0"
 dependencies = [
   "discord.py==2.7.1",
+  "icalendar>=6.1",
+  "recurring-ical-events>=3.4",
   "pymongo==4.20.3",
   "requests==2.34.2",
 ]

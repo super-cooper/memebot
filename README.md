@@ -181,3 +181,19 @@ uv run yamllint .
 ```shell
 uv run hadolint docker/Dockerfile
 ```
+
+### Scheduling
+
+Use `/schedule event` in a server where you and the bot have Create Events.
+Enter a future UTC range and duration. The poll offers up to 25 consecutive
+slots, with times localized in the embed. Participants can select multiple
+times or clear their selections. Only aggregate counts are displayed.
+The organizer's last dropdown immediately creates a Discord scheduled event.
+Polls stop after an hour of inactivity or a restart.
+
+Optional: submit a Google Calendar direct HTTPS iCal URL in the private
+`/schedule add` form. Treat the link as a password. Discord and the running
+bot receive it. The bot keeps only a 60-day busy-time snapshot in memory,
+without event titles or the URL. Reimport to refresh. Click Vote from
+calendar to share availability in a poll. Floating times use UTC.
+`/schedule remove` deletes the snapshot, leaving existing votes unchanged.
